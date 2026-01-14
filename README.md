@@ -30,6 +30,8 @@ Interesse consolidado em **patrimônio histórico, reuso adaptativo, planejament
 Experiência adquirida em ambiente profissional, com orientação de profissionais experientes e participação ativa nos processos de projeto e obra.
 
 ---
+## 🎓 **Cursos e Aperfeiçoamentos** 🏛️ **Capacitação em Regularização Fundiária Urbana (Reurb)** – Escola de Governo, com certificado. 🌆 Foco em políticas públicas, urbanismo inclusivo e instrumentos de regularização. ♿ **Curso de Acessibilidade e Desenho Universal** – Escola de Governo, com certificado. 🌿 Abordagem sobre inclusão social, acessibilidade arquitetônica e adequação de espaços urbanos e edificações conforme as normas NBR 9050. ---
+---
 
 ## 🧩 Projetos de Maior Relevância
 
